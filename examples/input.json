@@ -1,0 +1,33 @@
+{
+  "targetVersions": { "bios": "2.1.0", "bmc": "1.8.0", "nic": "5.4.0" },
+  "batchSize": 2,
+  "compatibilityMatrix": [
+    { "vendor": "dell", "bios": "2.0.0", "bmc": "1.7.0", "nic": "5.3.0" },
+    { "vendor": "dell", "bios": "2.1.0", "bmc": "1.7.0", "nic": "5.3.0" },
+    { "vendor": "dell", "bios": "2.1.0", "bmc": "1.8.0", "nic": "5.3.0" },
+    { "vendor": "dell", "bios": "2.1.0", "bmc": "1.8.0", "nic": "5.4.0" },
+    { "vendor": "hpe", "bios": "2.0.0", "bmc": "1.7.0", "nic": "5.3.0" },
+    { "vendor": "hpe", "bios": "2.1.0", "bmc": "1.8.0", "nic": "5.4.0" }
+  ],
+  "nonRollbackable": [
+    { "bios": "2.1.0", "bmc": "1.7.0", "nic": "5.4.0" }
+  ],
+  "nodes": [
+    {
+      "id": "node-a1",
+      "vendor": "dell",
+      "drained": true,
+      "bmcHealthy": true,
+      "components": { "bios": "2.0.0", "bmc": "1.7.0", "nic": "5.3.0" },
+      "rollbackImages": { "bios": ["2.0.0"], "bmc": ["1.7.0"], "nic": ["5.3.0"] }
+    },
+    {
+      "id": "node-b1",
+      "vendor": "hpe",
+      "drained": true,
+      "bmcHealthy": false,
+      "components": { "bios": "2.0.0", "bmc": "1.7.0", "nic": "5.3.0" },
+      "rollbackImages": { "bios": ["2.0.0"], "bmc": ["1.7.0"], "nic": ["5.3.0"] }
+    }
+  ]
+}

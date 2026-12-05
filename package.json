@@ -1,0 +1,13 @@
+{
+  "name": "firmware-version-rollout-validator",
+  "version": "1.0.0",
+  "description": "验证节点池固件（BIOS/BMC/网卡）滚动升级批次、兼容矩阵与回滚条件；不更新真实固件",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node src/cli.js"
+  }
+}
